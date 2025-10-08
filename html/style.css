@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    font-family: 'Creepster', cursive;
+    background: url("timburtonimag.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: #f5f5f5;
+    overflow: hidden;
+}
+
+.cover {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: rgba(0,0,0,0.7);
+    text-align: center;
+}
+
+.cover h1 {
+    font-size: 3rem;
+    color: #ff6600;
+    text-shadow: 3px 3px 10px #000;
+}
+
+.cover button {
+    margin-top: 20px;
+    background-color: #222;
+    color: #ff6600;
+    border: 2px solid #ff6600;
+    font-size: 1.2rem;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.cover button:hover {
+    background-color: #ff6600;
+    color: #111;
+}
+
+.book {
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+    position: relative;
+}
+
+.page {
+    background-color: rgba(26,26,26,0.95);
+    border: 2px solid #ff6600;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.page button {
+    background-color: #222;
+    color: #ff6600;
+    border: 1px solid #ff6600;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 10px;
+}
+
+.page button:hover {
+    background-color: #ff6600;
+    color: #111;
+}
+
+.hidden { display: none; }
+
+#music-btn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    z-index: 100;
+    background-color: #222;
+    color: #ff6600;
+    border: 2px solid #ff6600;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#music-btn:hover {
+    background-color: #ff6600;
+    color: #111;
+}
+
+.special-img {
+    display: block;
+    margin: 20px auto;
+    max-width: 80%;
+    border-radius: 10px;
+}

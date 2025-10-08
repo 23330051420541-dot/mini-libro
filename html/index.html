@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Relojero de los Corazones Rotos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Portada -->
+<div class="cover">
+    <h1>El Relojero de los Corazones Rotos</h1>
+    <button id="open-btn">Abrir Libro</button>
+</div>
+
+<!-- Libro -->
+<div class="book hidden">
+
+    <!-- Botón de música -->
+    <button id="music-btn">🔊 Reproducir Música</button>
+
+    <!-- Página 1 -->
+    <div class="page page1">
+        <h2>Capítulo 1</h2>
+        <p>En el pueblo de Sombravía, donde los árboles susurraban secretos y las sombras tenían nombre, vivía Eliot, un joven de piel pálida como cera derretida y ojos que giraban como engranajes sin aceite. Su taller era un mausoleo de relojes emocionales: algunos lloraban, otros reían, y unos simplemente se detenían cuando alguien moría de amor...</p>
+        <button class="next-page">Siguiente página</button>
+    </div>
+
+    <!-- Página 2 -->
+    <div class="page page2 hidden">
+        <h2>Capítulo 2</h2>
+        <p>Pero Eliot, cegado por la promesa de fama, vendió ese reloj a un coleccionista de rarezas. Lo hizo por ambición. Por miedo. Por cobardía. El reloj lloró durante tres días. Clara lo vio en una vitrina, atrapado como un recuerdo que no quería recordar. Y sin decir palabra, se fue...</p>
+        <button class="prev-page">Página anterior</button>
+        <button class="next-page">Siguiente página</button>
+    </div>
+
+    <!-- Página 3 -->
+    <div class="page page3 hidden">
+        <h2>Capítulo 3</h2>
+        <p>La noche 100, con los dedos temblando y el corazón oxidado, colocó el reloj en la ventana de Clara. No tocó la puerta. No dijo nada. El reloj comenzó a latir con una melodía triste, la misma que Clara tocaba cuando estaba sola. Ella bajó. Lo vio. Y lo escuchó...</p>
+        <p>—“No puedo deshacer lo que hice,” dijo Eliot, con voz de papel quemado. “Pero puedo cambiar lo que soy.”</p>
+        <p>Clara no respondió. Pero dejó que el reloj siguiera latiendo en su ventana. Desde entonces, cada vez que Clara tocaba su violín, el reloj sonreía. Y Eliot, desde su taller, volvía a creer en los latidos.</p>
+        <button class="prev-page">Página anterior</button>
+        <button class="next-page">Siguiente página</button>
+    </div>
+
+    <!-- Página 4 -->
+    <div class="page page4 hidden">
+        <h2>Con cariño</h2>
+        <p>Atte: ❤️Kenji, para Risitos❤️</p>
+        <img src="ricitos.jpg" alt="Ricitos" class="special-img">
+        <button class="prev-page">Página anterior</button>
+        <button id="home-btn">Volver al inicio</button>
+    </div>
+</div>
+
+<!-- Audio -->
+<audio id="bg-music" loop>
+  <source src="halloween.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
